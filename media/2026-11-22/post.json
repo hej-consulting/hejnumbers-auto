@@ -1,0 +1,63 @@
+{
+ "topic": "Hottest planets in the solar system (mean surface temperature)",
+ "title": "Hottest planets",
+ "subtitle": "Mean surface temp. in °C",
+ "hook": "Is the planet closest to the Sun the hottest? Guess #1!",
+ "items": [
+  {
+   "label": "Venus",
+   "value": "464 °C",
+   "number": 464,
+   "sources": [
+    "https://science.nasa.gov/solar-system/temperatures-across-our-solar-system",
+    "https://en.wikipedia.org/wiki/Venus"
+   ]
+  },
+  {
+   "label": "Mercury",
+   "value": "167 °C",
+   "number": 167,
+   "sources": [
+    "https://science.nasa.gov/resource/solar-system-temperatures",
+    "https://www.worldatlas.com/space/the-hottest-and-coldest-planets-of-our-solar-system.html"
+   ]
+  },
+  {
+   "label": "Earth",
+   "value": "15 °C",
+   "number": 15,
+   "sources": [
+    "https://science.nasa.gov/resource/solar-system-temperatures",
+    "https://www.vedantu.com/question-answer/list-of-hottest-and-coldest-planets-in-the-solar-system-5ecf56cdc27c8354fb0ca0c1"
+   ]
+  },
+  {
+   "label": "Mars",
+   "value": "-65 °C",
+   "number": -65,
+   "sources": [
+    "https://science.nasa.gov/resource/solar-system-temperatures",
+    "https://www.vedantu.com/question-answer/list-of-hottest-and-coldest-planets-in-the-solar-system-5ecf56cdc27c8354fb0ca0c1"
+   ]
+  }
+ ],
+ "fact": "Venus is hotter than Mercury, even though it orbits almost twice as far from the Sun.",
+ "fact_sources": [
+  "https://science.nasa.gov/venus/venus-facts/",
+  "https://3dsolarsystem.online/hottest-planets/"
+ ],
+ "source": "NASA",
+ "captions": {
+  "instagram": "Closest to the Sun doesn't mean hottest! 🔥 Venus beats Mercury thanks to its thick CO₂ atmosphere. Did you guess it? Which planet surprised you most? Tell us below 👇\nSource: NASA Planetary Fact Sheet\n#top4 #hejnumbers #space #planets #venus #science",
+  "tiktok": "Hottest planet? It's NOT Mercury! 🔥 Did you guess #1? #hejnumbers #space #venus #science",
+  "linkedin": "Venus has a mean surface temperature of 464 °C, far above Mercury's 167 °C, even though Mercury is closer to the Sun. The reason is Venus's dense CO₂ atmosphere, which traps heat in a runaway greenhouse effect. Did you expect this ranking? Source: NASA. #space #science #hejnumbers"
+ },
+ "bg": "sand",
+ "format": "reel",
+ "files": {
+  "reel": "reel_154101.mp4",
+  "reel_thumb": "reel_154101_thumb.jpg",
+  "image": "image_154101.jpg"
+ },
+ "date": "2026-11-22"
+}

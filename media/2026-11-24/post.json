@@ -1,0 +1,69 @@
+{
+ "topic": "largest freshwater lakes by volume",
+ "title": "Freshwater lakes by volume",
+ "subtitle": "Volume in km³",
+ "hook": "Which lake holds the most fresh water?",
+ "items": [
+  {
+   "label": "Lake Baikal",
+   "value": "~23,600",
+   "number": 23600,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "https://7wonders.org/europe/russia/irkutsk/baikal-lake/"
+   ]
+  },
+  {
+   "label": "Lake Tanganyika",
+   "value": "~18,900",
+   "number": 18900,
+   "sources": [
+    "https://www.worldatlas.com/articles/the-largest-lakes-in-the-world-by-volume.html",
+    "https://www.newworldencyclopedia.org/entry/Lake_Tanganyika"
+   ]
+  },
+  {
+   "label": "Lake Superior",
+   "value": "~12,100",
+   "number": 12100,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Superior",
+    "https://www.ebsco.com/research-starters/environmental-sciences/freshwater-lakes/"
+   ]
+  },
+  {
+   "label": "Lake Malawi",
+   "value": "~8,500",
+   "number": 8500,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Malawi",
+    "https://www.worldatlas.com/lakes/the-largest-freshwater-lakes-in-the-world-by-volume.html"
+   ]
+  }
+ ],
+ "fact": "Lake Baikal holds more water than all five North American Great Lakes combined.",
+ "fact_sources": [
+  "https://en.wikipedia.org/wiki/Lake_Baikal",
+  "https://7wonders.org/europe/russia/irkutsk/baikal-lake/"
+ ],
+ "source": "Wikipedia, WorldAtlas, NASA",
+ "captions": {
+  "instagram": "One lake in Siberia holds about a fifth of the world's unfrozen fresh surface water! 💧 Swipe to see the Top 4 freshwater lakes by volume. Which one surprised you most? Tell us in the comments!\nSource: Wikipedia, WorldAtlas, NASA\n#top4 #hejnumbers #lakes #water #geography #nature",
+  "tiktok": "Which lake holds the most fresh water on Earth? 💧 Did you guess Lake Baikal? #hejnumbers #lakes #geography #top4",
+  "linkedin": "Lake Baikal in Siberia holds roughly 23,600 km³ of fresh water, about a fifth of the world's unfrozen fresh surface water. It is followed by Lake Tanganyika, Lake Superior and Lake Malawi, ranked by volume rather than surface area. Did you expect depth to matter more than size? Source: Wikipedia, WorldAtlas, NASA #hejnumbers #geography #water"
+ },
+ "bg": "grau",
+ "format": "carousel",
+ "files": {
+  "reel": "reel_154946.mp4",
+  "reel_thumb": "reel_154946_thumb.jpg",
+  "image": "image_154946.jpg",
+  "carousel": [
+   "slide_154946_1.jpg",
+   "slide_154946_2.jpg",
+   "slide_154946_3.jpg",
+   "slide_154946_4.jpg"
+  ]
+ },
+ "date": "2026-11-24"
+}

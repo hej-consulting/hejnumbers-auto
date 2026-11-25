@@ -1,0 +1,63 @@
+{
+ "topic": "smallest countries by area",
+ "title": "Smallest countries",
+ "subtitle": "Area in km²",
+ "hook": "Can you guess the tiniest country?",
+ "items": [
+  {
+   "label": "Vatican City",
+   "value": "0.44 km²",
+   "number": 0.44,
+   "sources": [
+    "https://www.populationpyramids.org/smallest-countries",
+    "https://www.worlddata.info/the-smallest-countries.php"
+   ]
+  },
+  {
+   "label": "Monaco",
+   "value": "~2 km²",
+   "number": 2.0,
+   "sources": [
+    "https://www.populationpyramids.org/smallest-countries",
+    "https://www.worlddata.info/the-smallest-countries.php"
+   ]
+  },
+  {
+   "label": "Nauru",
+   "value": "21 km²",
+   "number": 21,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nauru",
+    "https://www.worldatlas.com/geography/the-smallest-countries-in-the-world.html"
+   ]
+  },
+  {
+   "label": "Tuvalu",
+   "value": "26 km²",
+   "number": 26,
+   "sources": [
+    "https://www.worldatlas.com/geography/the-smallest-countries-in-the-world.html",
+    "https://en.wikipedia.org/wiki/Outline_of_Tuvalu"
+   ]
+  }
+ ],
+ "fact": "Vatican City is a sovereign country, yet it sits entirely inside the city of Rome.",
+ "fact_sources": [
+  "https://www.countries-ofthe-world.com/smallest-countries.html",
+  "https://www.mapsofworld.com/world-top-ten/world-top-ten-smallest-island-countries.html"
+ ],
+ "source": "Wikipedia, WorldAtlas",
+ "captions": {
+  "instagram": "Some countries are smaller than a city park! 🌍 Vatican City covers just 0.44 km² and sits inside Rome. Which of these tiny countries would you visit first? Source: Wikipedia, WorldAtlas, worlddata.info #top4 #hejnumbers #countries #geography #funfacts #didyouknow",
+  "tiktok": "The 4 smallest countries on Earth! 🌍 Did you know #1 sits inside a city? Which one would you visit? #hejnumbers #top4 #geography #countries",
+  "linkedin": "The world's four smallest countries are Vatican City (0.44 km²), Monaco (~2 km²), Nauru (21 km²) and Tuvalu (26 km²). Vatican City is a sovereign state located entirely within Rome. Which microstate do you find most interesting? Source: Wikipedia, WorldAtlas, worlddata.info #geography #countries #hejnumbers"
+ },
+ "bg": "sand",
+ "format": "reel",
+ "files": {
+  "reel": "reel_155405.mp4",
+  "reel_thumb": "reel_155405_thumb.jpg",
+  "image": "image_155405.jpg"
+ },
+ "date": "2026-11-25"
+}

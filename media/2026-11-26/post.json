@@ -1,0 +1,63 @@
+{
+ "topic": "highest mountains above sea level",
+ "title": "Highest mountains on Earth",
+ "subtitle": "Height above sea level in metres",
+ "hook": "Can you guess #1?",
+ "items": [
+  {
+   "label": "Mount Everest",
+   "value": "8,849 m",
+   "number": 8849,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://www.worldatlas.com/mountains/10-highest-mountains-in-the-world.html"
+   ]
+  },
+  {
+   "label": "K2",
+   "value": "8,611 m",
+   "number": 8611,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_by_elevation",
+    "https://www.worldatlas.com/mountains/10-highest-mountains-in-the-world.html"
+   ]
+  },
+  {
+   "label": "Kangchenjunga",
+   "value": "8,586 m",
+   "number": 8586,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_by_elevation",
+    "https://www.muchbetteradventures.com/magazine/highest-mountains-in-the-world-top-10/"
+   ]
+  },
+  {
+   "label": "Lhotse",
+   "value": "8,516 m",
+   "number": 8516,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_mountains_by_elevation",
+    "https://www.mappr.co/highest-mountains-in-the-world/"
+   ]
+  }
+ ],
+ "fact": "Kangchenjunga was believed to be the world's highest peak until the mid-1800s.",
+ "fact_sources": [
+  "https://en.wikipedia.org/wiki/Kangchenjunga",
+  "https://www.mappr.co/highest-mountains-in-the-world/"
+ ],
+ "source": "Wikipedia, WorldAtlas",
+ "captions": {
+  "instagram": "Only four peaks on Earth rise above 8,500 m! 🏔️ Everest tops the list, but did you know the 3rd-highest peak was once thought to be #1? Which of these would you most like to see in person? Sources: Wikipedia, WorldAtlas #top4 #hejnumbers #mountains #geography #everest #didyouknow",
+  "tiktok": "Four mountains soar above 8,500 m. Can you name all of them? 🏔️ #hejnumbers #mountains #geography #top4",
+  "linkedin": "The four highest mountains on Earth all rise above 8,500 m: Everest (8,849 m), K2, Kangchenjunga and Lhotse. Kangchenjunga was even believed to be the world's highest peak until the mid-1800s. Which summit would you most like to visit? Sources: Wikipedia, WorldAtlas #geography #mountains #data"
+ },
+ "bg": "grau",
+ "format": "image",
+ "files": {
+  "reel": "reel_155030.mp4",
+  "reel_thumb": "reel_155030_thumb.jpg",
+  "image": "image_155030.jpg"
+ },
+ "date": "2026-11-26"
+}

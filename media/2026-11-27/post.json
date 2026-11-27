@@ -1,0 +1,63 @@
+{
+ "topic": "farthest planets from the Sun (average distance)",
+ "title": "Farthest planets from the Sun",
+ "subtitle": "Avg. distance from Sun, B km",
+ "hook": "Can you guess #1?",
+ "items": [
+  {
+   "label": "Neptune",
+   "value": "4.5 B km",
+   "number": 4.5,
+   "sources": [
+    "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "https://en.wikipedia.org/wiki/Neptune"
+   ]
+  },
+  {
+   "label": "Uranus",
+   "value": "2.9 B km",
+   "number": 2.9,
+   "sources": [
+    "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "https://spacedge.nss.org/pluginfile.php/256/mod_folder/content/0/Planet%20Distances%20Table.pdf?forcedownload=1"
+   ]
+  },
+  {
+   "label": "Saturn",
+   "value": "1.4 B km",
+   "number": 1.4,
+   "sources": [
+    "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "https://spacedge.nss.org/pluginfile.php/256/mod_folder/content/0/Planet%20Distances%20Table.pdf?forcedownload=1"
+   ]
+  },
+  {
+   "label": "Jupiter",
+   "value": "0.78 B km",
+   "number": 0.78,
+   "sources": [
+    "https://science.nasa.gov/solar-system/planets/planet-sizes-and-locations-in-our-solar-system/",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html"
+   ]
+  }
+ ],
+ "fact": "Sunlight takes about 4 hours to reach Neptune, but only about 8 minutes to reach Earth.",
+ "fact_sources": [
+  "https://www.sciencenewstoday.org/how-far-is-neptune-from-the-sun",
+  "https://www.fingerlakes1.com/2024/06/19/the-farthest-planet-in-the-solar-system-how-far-is-neptune-from-the-sun/"
+ ],
+ "source": "NASA",
+ "captions": {
+  "instagram": "Space is BIG. 🌌 The four giant planets sit far, far away from our Sun, and Neptune is about 30 times farther out than Earth.\n\nWhich planet did you think was the farthest from the Sun? Tell us in the comments! 👇\n\nSource: NASA\n\n#top4 #hejnumbers #space #solarsystem #planets #astronomy",
+  "tiktok": "Neptune is about 4.5 billion km from the Sun! 🌌 Did you know the Sun's light needs 4+ hours to get there? #hejnumbers #space #planets #solarsystem",
+  "linkedin": "The four giant planets orbit at very different distances from the Sun. Neptune averages about 4.5 billion km, Uranus 2.9 billion km, Saturn 1.4 billion km and Jupiter 0.78 billion km. Sunlight needs over 4 hours to reach Neptune. Which of these distances surprises you most? Source: NASA\n\n#space #astronomy #hejnumbers"
+ },
+ "bg": "sand",
+ "format": "reel",
+ "files": {
+  "reel": "reel_154505.mp4",
+  "reel_thumb": "reel_154505_thumb.jpg",
+  "image": "image_154505.jpg"
+ },
+ "date": "2026-11-27"
+}

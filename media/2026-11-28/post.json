@@ -1,0 +1,69 @@
+{
+ "topic": "Most species-rich vertebrate groups",
+ "title": "Most species-rich vertebrate groups",
+ "subtitle": "Number of described species",
+ "hook": "Which animal group has the most species? Can you guess #1?",
+ "items": [
+  {
+   "label": "Fishes",
+   "value": "~37,000",
+   "number": 37109,
+   "sources": [
+    "https://nc.iucnredlist.org/redlist/content/attachment_files/2025-1_RL_Table_1a.pdf",
+    "https://nc.iucnredlist.org/redlist/content/attachment_files/2024-1_RL_Table_1a_v2.pdf"
+   ]
+  },
+  {
+   "label": "Reptiles",
+   "value": "~12,500",
+   "number": 12500,
+   "sources": [
+    "http://www.reptile-database.org/db-info/news.html",
+    "https://nc.iucnredlist.org/redlist/content/attachment_files/2025-1_RL_Table_1a.pdf"
+   ]
+  },
+  {
+   "label": "Birds",
+   "value": "~11,200",
+   "number": 11200,
+   "sources": [
+    "https://www.worldbirdnames.org/new/",
+    "https://nc.iucnredlist.org/redlist/content/attachment_files/2024-1_RL_Table_1a_v2.pdf"
+   ]
+  },
+  {
+   "label": "Amphibians",
+   "value": "~9,000",
+   "number": 9000,
+   "sources": [
+    "https://amphibiaweb.org/",
+    "https://nc.iucnredlist.org/redlist/content/attachment_files/2025-1_RL_Table_1a.pdf"
+   ]
+  }
+ ],
+ "fact": "Greenland sharks can live 270+ years, the longest lifespan of any known vertebrate.",
+ "fact_sources": [
+  "https://en.wikipedia.org/wiki/Greenland_shark",
+  "https://www.sharksider.com/biggest-sharks-world/"
+ ],
+ "source": "IUCN Red List",
+ "captions": {
+  "instagram": "Fish dominate the vertebrate world, but who comes next? 🐟🦎🐦🐸\nReptiles actually beat birds and amphibians in species count!\nWhich of these surprised you most? Tell us in the comments 👇\nSource: IUCN Red List, Reptile Database, AmphibiaWeb, IOC World Bird List\n#top4 #hejnumbers #animals #nature #biodiversity #wildlife",
+  "tiktok": "Which vertebrate group has the most species? Reptiles beat birds! 🦎 Did you guess right? #hejnumbers #animals #nature #biodiversity",
+  "linkedin": "Fishes are the most species-rich vertebrate group with roughly 37,000 described species. Reptiles (~12,500) rank ahead of birds (~11,200) and amphibians (~9,000). Which of these numbers surprised you most? Source: IUCN Red List, Reptile Database, AmphibiaWeb. #biodiversity #nature #data"
+ },
+ "bg": "grau",
+ "format": "carousel",
+ "files": {
+  "reel": "reel_153902.mp4",
+  "reel_thumb": "reel_153902_thumb.jpg",
+  "image": "image_153902.jpg",
+  "carousel": [
+   "slide_153902_1.jpg",
+   "slide_153902_2.jpg",
+   "slide_153902_3.jpg",
+   "slide_153902_4.jpg"
+  ]
+ },
+ "date": "2026-11-28"
+}

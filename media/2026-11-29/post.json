@@ -1,0 +1,63 @@
+{
+ "topic": "Largest empires in history by peak area",
+ "title": "Largest empires in history",
+ "subtitle": "Peak area in million km²",
+ "hook": "Can you guess the biggest empire ever?",
+ "items": [
+  {
+   "label": "British Empire",
+   "value": "~35.5M km²",
+   "number": 35.5,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_empires",
+    "https://sapiro.app/en/blog/largest-empires-history/"
+   ]
+  },
+  {
+   "label": "Mongol Empire",
+   "value": "~24M km²",
+   "number": 24.0,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_empires",
+    "https://panchronia.com/en/articles/largest-empires-in-history/"
+   ]
+  },
+  {
+   "label": "Russian Empire",
+   "value": "~22.8M km²",
+   "number": 22.8,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_empires",
+    "https://www.legit.ng/ask-legit/top/1732735-the-top-10-largest-empires-history-include-covered-a-quarter-globe/"
+   ]
+  },
+  {
+   "label": "Qing dynasty",
+   "value": "~14.7M km²",
+   "number": 14.7,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_largest_empires",
+    "https://panchronia.com/en/articles/largest-empires-in-history/"
+   ]
+  }
+ ],
+ "fact": "The British Empire once covered roughly a quarter of all land on Earth, around 1920.",
+ "fact_sources": [
+  "https://www.legit.ng/ask-legit/top/1732735-the-top-10-largest-empires-history-include-covered-a-quarter-globe/",
+  "https://panchronia.com/en/articles/largest-empires-in-history/"
+ ],
+ "source": "Wikipedia, published estimates",
+ "captions": {
+  "instagram": "One empire once covered nearly a quarter of the planet's land 🌍\nHere are the 4 largest empires in history by peak area.\nWhich one surprised you most? Tell us in the comments!\nSource: Wikipedia (List of largest empires), published historical estimates. Values are approximate.\n#top4 #hejnumbers #history #empires #historyfacts #didyouknow",
+  "tiktok": "Which empire was the biggest ever? 🌍 Did you guess #1? #hejnumbers #history #empires #top4",
+  "linkedin": "At its peak around 1920, the British Empire covered about 35.5 million km², roughly a quarter of Earth's land. The Mongol Empire (~24M km²) was the largest contiguous land empire, followed by the Russian Empire (~22.8M km²) and the Qing dynasty (~14.7M km²). Which of these would you have ranked first? Source: Wikipedia (List of largest empires), historical estimates. #History #Empires #hejnumbers"
+ },
+ "bg": "sand",
+ "format": "reel",
+ "files": {
+  "reel": "reel_153933.mp4",
+  "reel_thumb": "reel_153933_thumb.jpg",
+  "image": "image_153933.jpg"
+ },
+ "date": "2026-11-29"
+}

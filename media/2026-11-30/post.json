@@ -1,0 +1,63 @@
+{
+ "topic": "Largest motor vehicle producers 2025",
+ "title": "Top vehicle-making countries",
+ "subtitle": "Vehicles built 2025, millions",
+ "hook": "Which country builds the most vehicles?",
+ "items": [
+  {
+   "label": "China",
+   "value": "34.5 M",
+   "number": 34.53,
+   "sources": [
+    "https://www.visualcapitalist.com/ranked-the-worlds-top-vehicle-producers/",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_motor_vehicle_production"
+   ]
+  },
+  {
+   "label": "United States",
+   "value": "10.2 M",
+   "number": 10.24,
+   "sources": [
+    "https://automotionadvisory.com/en/insights/car-production-by-country",
+    "https://www.wionews.com/photos/world-s-top-vehicle-producers-top-10-countries-making-the-most-cars-check-where-india-stands-1791411588518"
+   ]
+  },
+  {
+   "label": "Japan",
+   "value": "8.4 M",
+   "number": 8.41,
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_countries_by_motor_vehicle_production",
+    "https://chinainfigures.com/indicators/motor-vehicle-production/"
+   ]
+  },
+  {
+   "label": "India",
+   "value": "6.5 M",
+   "number": 6.49,
+   "sources": [
+    "https://www.visualcapitalist.com/ranked-the-worlds-top-vehicle-producers/",
+    "https://theworldinstats.com/motor-vehicle-production/"
+   ]
+  }
+ ],
+ "fact": "China built about 35.8% of the world's 96.4 million vehicles in 2025, up from 3.5% in 2000.",
+ "fact_sources": [
+  "https://automotionadvisory.com/en/insights/car-production-by-country",
+  "https://www.visualcapitalist.com/ranked-the-worlds-top-vehicle-producers/"
+ ],
+ "source": "OICA",
+ "captions": {
+  "instagram": "One country builds more than a third of all vehicles on Earth. 🚗\nChina leads with 34.5 million vehicles in 2025, ahead of the US, Japan and India.\nWhich country would you have guessed for #2?\nSource: OICA (2025 production statistics)\n#top4 #hejnumbers #economy #cars #industry #didyouknow",
+  "tiktok": "China built 34.5 million vehicles in 2025. Can you guess the #2 country? 🚗 #hejnumbers #top4 #economy #cars",
+  "linkedin": "China produced 34.5 million motor vehicles in 2025, more than three times the US total of 10.2 million. Japan (8.4 million) and India (6.5 million) complete the top 4. Which country do you expect to gain the most ground by 2030?\nSource: OICA\n#economy #manufacturing #automotive"
+ },
+ "bg": "grau",
+ "format": "reel",
+ "files": {
+  "reel": "reel_155523.mp4",
+  "reel_thumb": "reel_155523_thumb.jpg",
+  "image": "image_155523.jpg"
+ },
+ "date": "2026-11-30"
+}

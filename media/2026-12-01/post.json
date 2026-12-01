@@ -1,0 +1,69 @@
+{
+ "topic": "Skeleton regions with the most bones",
+ "title": "Body regions with most bones",
+ "subtitle": "Number of bones (adult)",
+ "hook": "Which body part has the most bones?",
+ "items": [
+  {
+   "label": "Both hands",
+   "value": "54",
+   "number": 54,
+   "sources": [
+    "https://206206.com/list-of-206-bones.html",
+    "https://measurscale.com/how-many-bones-in-hands-and-feet/"
+   ]
+  },
+  {
+   "label": "Both feet",
+   "value": "52",
+   "number": 52,
+   "sources": [
+    "https://measurscale.com/how-many-bones-in-hands-and-feet/",
+    "https://unitexplained.com/how-many-bones-are-in-the-hands-and-feet/"
+   ]
+  },
+  {
+   "label": "Spine",
+   "value": "26",
+   "number": 26,
+   "sources": [
+    "https://courses.lumenlearning.com/wm-biology2/chapter/human-axial-skeleton/",
+    "https://www.geeksforgeeks.org/biology/206-bones-in-human-body/"
+   ]
+  },
+  {
+   "label": "Ribs",
+   "value": "24",
+   "number": 24,
+   "sources": [
+    "https://www.geeksforgeeks.org/biology/206-bones-in-human-body/",
+    "https://byjus.com/neet/how-many-bones-are-in-the-axial-skeleton/"
+   ]
+  }
+ ],
+ "fact": "Your hands and feet hold 106 of your 206 bones, which is more than half of the whole skeleton.",
+ "fact_sources": [
+  "https://acibademinternational.com/blog/how-many-bones-in-the-human-body-a-skeletons-inventory/",
+  "https://measurscale.com/how-many-bones-in-hands-and-feet/"
+ ],
+ "source": "Anatomy references (adult skeleton)",
+ "captions": {
+  "instagram": "More than half of your bones sit in your hands and feet! 🦴\n\nTop 4 body regions by bone count: hands 54, feet 52, spine 26, ribs 24.\n\nDid you know that? Tell us in the comments which number surprised you most!\n\nSource: standard adult anatomy references (206-bone skeleton)\n\n#top4 #hejnumbers #humanbody #anatomy #skeleton #didyouknow",
+  "tiktok": "Which body part has the most bones? Hands 54, feet 52! Did you guess it? 🦴 #hejnumbers #top4 #humanbody #didyouknow",
+  "linkedin": "An adult skeleton has 206 bones, and the largest share is in the extremities: both hands hold 54 and both feet hold 52. The spine (26) and the ribs (24) follow. Many small bones joined by many joints give us fine motor control and flexible arches. Did you expect the hands and feet to top the list? Source: standard adult anatomy references. #hejnumbers #anatomy #humanbody"
+ },
+ "bg": "sand",
+ "format": "carousel",
+ "files": {
+  "reel": "reel_170018.mp4",
+  "reel_thumb": "reel_170018_thumb.jpg",
+  "image": "image_170018.jpg",
+  "carousel": [
+   "slide_170018_1.jpg",
+   "slide_170018_2.jpg",
+   "slide_170018_3.jpg",
+   "slide_170018_4.jpg"
+  ]
+ },
+ "date": "2026-12-01"
+}

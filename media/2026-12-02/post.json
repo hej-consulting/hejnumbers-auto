@@ -1,0 +1,63 @@
+{
+ "topic": "largest main-belt asteroids by diameter",
+ "title": "Largest asteroid belt bodies",
+ "subtitle": "Mean diameter in km",
+ "hook": "Can you guess #1 in the asteroid belt?",
+ "items": [
+  {
+   "label": "Ceres",
+   "value": "~940 km",
+   "number": 940,
+   "sources": [
+    "https://www.britannica.com/science/asteroid/Physical-characteristics-of-asteroids",
+    "https://universemagazine.com/en/top-10-the-largest-asteroids-in-the-main-belt/"
+   ]
+  },
+  {
+   "label": "Vesta",
+   "value": "~525 km",
+   "number": 525,
+   "sources": [
+    "https://www.britannica.com/science/asteroid/Physical-characteristics-of-asteroids",
+    "https://www.worldatlas.com/space/how-big-are-the-largest-known-asteroids.html"
+   ]
+  },
+  {
+   "label": "Pallas",
+   "value": "~512 km",
+   "number": 512,
+   "sources": [
+    "https://www.physics.unlv.edu/~jeffery/astro/asteroid/asteroid_largest_table.html",
+    "https://www.worldatlas.com/space/how-big-are-the-largest-known-asteroids.html"
+   ]
+  },
+  {
+   "label": "Hygiea",
+   "value": "~433 km",
+   "number": 433,
+   "sources": [
+    "https://en.wikipedia.org/wiki/10_Hygiea",
+    "https://www.worldatlas.com/space/how-big-are-the-largest-known-asteroids.html"
+   ]
+  }
+ ],
+ "fact": "Ceres alone holds about a third of the whole asteroid belt's mass.",
+ "fact_sources": [
+  "https://sos.noaa.gov/catalog/datasets/ceres-dwarf-planet/",
+  "https://www.britannica.com/place/Ceres-dwarf-planet"
+ ],
+ "source": "Britannica, NOAA",
+ "captions": {
+  "instagram": "Between Mars and Jupiter lives a family of space giants 🪐 Ceres is almost twice as wide as #2! Which one surprised you most? Tell us in the comments 👇\nSource: Britannica, NOAA, WorldAtlas\n#top4 #hejnumbers #space #asteroids #astronomy #science",
+  "tiktok": "The 4 biggest bodies in the asteroid belt, and #1 is nearly twice as wide as #2! Did you know Ceres? #hejnumbers #space #asteroids #science",
+  "linkedin": "The four largest bodies in the main asteroid belt are Ceres (~940 km), Vesta (~525 km), Pallas (~512 km) and Hygiea (~433 km). Ceres alone holds about a third of the belt's total mass. Which space fact surprised you most?\nSource: Britannica, NOAA\n#astronomy #science #space"
+ },
+ "bg": "grau",
+ "format": "reel",
+ "files": {
+  "reel": "reel_170623.mp4",
+  "reel_thumb": "reel_170623_thumb.jpg",
+  "image": "image_170623.jpg"
+ },
+ "date": "2026-12-02"
+}

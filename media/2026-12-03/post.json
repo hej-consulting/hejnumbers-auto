@@ -1,0 +1,63 @@
+{
+ "topic": "busiest airports by passengers 2025",
+ "title": "Busiest airports 2025",
+ "subtitle": "Passengers in millions, 2025",
+ "hook": "Which airport handles 106 million travellers a year?",
+ "items": [
+  {
+   "label": "Atlanta (ATL)",
+   "value": "106.3 M",
+   "number": 106.3,
+   "sources": [
+    "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2025/",
+    "https://www.newsweek.com/map-reveals-top-20-busiest-airports-in-the-world-where-us-stands-12199647"
+   ]
+  },
+  {
+   "label": "Dubai (DXB)",
+   "value": "95.2 M",
+   "number": 95.2,
+   "sources": [
+    "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2025/",
+    "https://www.newsweek.com/map-reveals-top-20-busiest-airports-in-the-world-where-us-stands-12199647"
+   ]
+  },
+  {
+   "label": "Tokyo Haneda (HND)",
+   "value": "91.7 M",
+   "number": 91.7,
+   "sources": [
+    "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2025/",
+    "https://qz.com/worlds-busiest-airports-ranked-aci-world"
+   ]
+  },
+  {
+   "label": "Dallas/Fort Worth",
+   "value": "85.7 M",
+   "number": 85.7,
+   "sources": [
+    "https://blog.aci.aero/airport-economics/busiest-airports-in-the-world-2025/",
+    "https://aerospaceglobalnews.com/news/worlds-busiest-airports-2025-rankings-atlanta/"
+   ]
+  }
+ ],
+ "fact": "Airports worldwide handled about 9.8 billion passengers in 2025.",
+ "fact_sources": [
+  "https://aerospaceglobalnews.com/news/worlds-busiest-airports-2025-rankings-atlanta/",
+  "https://transitbarometer.com/busiest-airports/world/"
+ ],
+ "source": "ACI World",
+ "captions": {
+  "instagram": "Over 100 million people pass through the #1 airport every year. ✈️ Can you guess which one it is? Atlanta leads, but Tokyo Haneda is catching up fast. Which of these airports have you flown through? Tell us in the comments! 👇\nSource: ACI World (2025 traffic data)\n#top4 #hejnumbers #airports #travel #aviation #didyouknow",
+  "tiktok": "Atlanta handled 106.3 million passengers in 2025. Which airport do you think is #2? ✈️ #hejnumbers #airports #travel #top4",
+  "linkedin": "Atlanta remained the world's busiest airport in 2025 with 106.3 million passengers, ahead of Dubai (95.2 M) and Tokyo Haneda (91.7 M). Haneda climbed to third place, growing 6.7% on 2024. Which hub do you think will take the top spot next? Source: ACI World. #aviation #airports #data"
+ },
+ "bg": "sand",
+ "format": "image",
+ "files": {
+  "reel": "reel_172100.mp4",
+  "reel_thumb": "reel_172100_thumb.jpg",
+  "image": "image_172100.jpg"
+ },
+ "date": "2026-12-03"
+}

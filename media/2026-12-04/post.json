@@ -1,0 +1,63 @@
+{
+ "topic": "largest lakes by surface area",
+ "title": "Largest lakes by area",
+ "subtitle": "Surface area in km²",
+ "hook": "Can you guess #1? Spoiler: it's called a sea!",
+ "items": [
+  {
+   "label": "Caspian Sea",
+   "value": "371,000",
+   "number": 371000,
+   "sources": [
+    "https://www.mappr.co/largest-lakes-in-the-world/",
+    "https://realsize.world/en/water/lakes"
+   ]
+  },
+  {
+   "label": "Lake Superior",
+   "value": "82,100",
+   "number": 82100,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Superior",
+    "https://realsize.world/en/water/lakes"
+   ]
+  },
+  {
+   "label": "Lake Victoria",
+   "value": "~69,000",
+   "number": 69000,
+   "sources": [
+    "https://www.worldatlas.com/lakes/the-largest-lakes-in-the-world-by-surface-area.html",
+    "https://worldostats.com/global-stats/largest-lakes-by-surface-area/"
+   ]
+  },
+  {
+   "label": "Lake Huron",
+   "value": "59,600",
+   "number": 59600,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Huron",
+    "https://www.mappr.co/largest-lakes-in-the-world/"
+   ]
+  }
+ ],
+ "fact": "Lakes Michigan and Huron are one water body: ~117,000 km² combined, bigger than Lake Superior.",
+ "fact_sources": [
+  "https://en.wikipedia.org/wiki/Lake_Huron",
+  "https://www.mappr.co/largest-lakes-in-the-world/"
+ ],
+ "source": "Wikipedia, WorldAtlas",
+ "captions": {
+  "instagram": "The #1 lake is so big that it's named a sea! 🌊 Which lake surprised you most? Tell us in the comments!\nSource: Wikipedia, WorldAtlas\n#top4 #hejnumbers #lakes #geography #water #didyouknow",
+  "tiktok": "The world's largest lake is called a sea! 🌊 Did you guess it? #hejnumbers #lakes #geography #top4",
+  "linkedin": "The Caspian Sea, at about 371,000 km², is the world's largest lake by surface area. Lake Superior follows at 82,100 km² and is the largest freshwater lake when Michigan and Huron are counted separately. Which of these lakes would you most like to visit? Source: Wikipedia, WorldAtlas. #geography #data #hejnumbers"
+ },
+ "bg": "grau",
+ "format": "reel",
+ "files": {
+  "reel": "reel_155650.mp4",
+  "reel_thumb": "reel_155650_thumb.jpg",
+  "image": "image_155650.jpg"
+ },
+ "date": "2026-12-04"
+}
